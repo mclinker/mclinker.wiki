@@ -64,7 +64,7 @@ To build and run unit tests:
         cd ${MCLINKER_BUILD}
         make unittests
 
-Unit Test gives the tutorial of creating and writing a unit test for MCLinker.
+[Writing Unit Test](https://github.com/mclinker/mclinker/wiki/Writing-Unit-Test) gives the tutorial of creating and writing a unit test for MCLinker.
 
 ## Run Regression Tests
 MCLinker also contains a set of regression tests inside the repository, under ${MCLINKER_SRC}/test. The regression tests help to verify the specific features of MCLinker. To run the regression tests, simply go into the build directory and run the command _make check_.
