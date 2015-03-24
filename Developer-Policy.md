@@ -1,4 +1,3 @@
-## Developer Policy
 This developer policy describes the guidelines and process of how to make contributions to MCLinker. The intent of the policy is to smooth the naturally distributed development process of the project and avoid possible miscommunication and unnecessary efforts.
 
 The following describes the guidelines and review process.
