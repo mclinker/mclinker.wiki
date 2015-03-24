@@ -11,11 +11,11 @@ The following describes the guidelines and review process.
 ### Review Process
 Each change has three review stages:
 
-##### <font color=#006666>Stage 1: Submitting test cases with a purpose statement</font>
+##### Stage 1: Submitting test cases with a purpose statement
 Developers should provide new unit test cases for the new features and state a simple purpose statement for the patch. Reviewers should verify that the patch fit the stated purpose.
 
-##### <font color=#006666>Stage 2: Submitting a scaffolding patch</font>
+##### Stage 2: Submitting a scaffolding patch
 A Scaffolding patch contains just the class declarations and function interfaces, without any implementation details. Reviewers are responsible to make sure the creation/destruction relationships between classes are decent. Generally, how and when the classes are created/destroyed should be checked. The submitted scaffolding patch is expected to be compile-able, and run-able after committing it.
 
-##### <font color=#006666>Stage 3: Submitting an implementation patch</font>
+##### Stage 3: Submitting an implementation patch
 After we run through the scaffolding stage, reviewers can quickly review the implementation patch. Reviewers are not necessarily required to spend much time reviewing the implementation, as the implementation passes the submitted test cases.
