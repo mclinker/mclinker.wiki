@@ -5,7 +5,7 @@
 
 > Abstract
 
-The tutorial targets both researchers and students who are interested in using LLVM and MCLinker. This tutorial provides a detailed look at LLVM and MCLinker, esp., how to use them and how they work together.
+The tutorial targets both researchers and students who are interested in using LLVM and MCLinker. This tutorial provides a detailed look at LLVM and MCLinker, including how to use them and how they work together.
 
 > About MCLinker and LLVM
 
