@@ -1,4 +1,3 @@
-## Modular Linker
 MCLinker is a modular and reusable linking tool. MCLinker can be used as a **linker library**. A set of APIs are provided to achieve the whole linking process.
 
 #### IRBuilder
