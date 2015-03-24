@@ -79,4 +79,4 @@ MCLinker follows Google's C++ style, and for the include style, it follows LLVM 
         make cpplint
 
 ## Bug Reports
-Please report bugs and problems to Issues. Any suggestion for improvement is also welcome.
+Please report bugs and problems to [Issues](https://github.com/mclinker/mclinker/issues). Any suggestion for improvement is also welcome.
