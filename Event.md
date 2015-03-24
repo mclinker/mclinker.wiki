@@ -60,7 +60,7 @@ Diana Chen, MediaTek Inc.
 
 > Media
 
-Video and slides are available on the [conference site](http://coscup.org/2012/zh-tw/program/)
+Video and slides are available on the [conference site](http://coscup.org/2012/zh-tw/program/).
 
 > Presenter
 
