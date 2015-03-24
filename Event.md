@@ -40,8 +40,7 @@ MCLinker is a toolchain infrastructure designed for optimizing programs in all s
 
 > Presenter
 
-Chinyen Chou, MediaTek Inc. <br>
-One of the major developers in the MCLinker project. Chinyen Chou currently focuses on linker implementation and optimization.
+Chinyen Chou, MediaTek Inc.
 
 ## 2013 European LLVM Conference
 #### MCLinker: Design and Implementation of a Fragments-based Target-independent Linker
@@ -53,8 +52,7 @@ Video and slides are available on the [conference site](http://llvm.org/devmtg/2
 
 > Presenter
 
-Diana Chen, MediaTek Inc. <br>
-One of the major developers in the MCLinker project.
+Diana Chen, MediaTek Inc.
 
 ## 2012 COSCUP
 #### MCLinker -- an LLVM Linker for Mobile Computing
@@ -66,6 +64,4 @@ Video and slides are available on the [conference site](http://coscup.org/2012/z
 
 > Presenter
 
-Diana Chen, MediaTek Inc. <br>
-One of the major developers in the MCLinker project.
-
+Diana Chen, MediaTek Inc.
