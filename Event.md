@@ -44,7 +44,7 @@ Chinyen Chou, MediaTek Inc.
 
 ## 2013 European LLVM Conference
 #### MCLinker: Design and Implementation of a Fragments-based Target-independent Linker
-[2013 European LLVM Conference](http://llvm.org/devmtg/2013-04/), 29-30 April, 2013
+[2013 European LLVM Conference](http://llvm.org/devmtg/2013-04/), 29-30 April, 2013, Paris, France
 
 > Media
 
