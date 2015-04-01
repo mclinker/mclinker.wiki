@@ -12,3 +12,5 @@ This page gives the tutorial of how to write a unit test for MCLinker.
 [Developer Policy](https://github.com/mclinker/mclinker/wiki/Developer-Policy) <br>
 To make contributions to MCLinker? This page describes how the patch committing and review process is.
 
+[Downloads](https://github.com/mclinker/mclinker/wiki/Downloads) <br>
+This page contains MCLinker related documents and the source code tarball of old revisions.
