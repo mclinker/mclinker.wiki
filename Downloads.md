@@ -18,7 +18,7 @@ An introduction of MCLinker, what, why and how.
 These slides introduce to two major linking algorithms in MCLinker - *Symbol Resolution* and *Applying Relocation*. The control flow and related components of these algorithms are described.
 
 ## Revisions
-Following are the revisions before 2014. Later revisions can be found in source branch.
+Following are the revisions before 2014. Later revisions can be found in [source branch](https://github.com/mclinker/mclinker).
 
 [Andes 2.6.0](https://drive.google.com/open?id=0ByKlz3wk88VbVE5udUhHaHhuY0k&authuser=0) (January 2014)
 
