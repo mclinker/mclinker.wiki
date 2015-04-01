@@ -1,4 +1,4 @@
-Welcome to the mclinker wiki!
+Welcome to the MCLinker wiki!
 ### Wiki Index
 [Getting Started](https://github.com/mclinker/mclinker/wiki/Getting-Started) <br>
 A quick start of MCLinker. This page gives the tutorial of downloading and building MCLinker.
