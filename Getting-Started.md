@@ -5,7 +5,7 @@ Follow the steps below to build MCLinker project.
 ##### Prepare MCLinker and LLVM
 1. Download MCLinker source code into ${MCLINKER_SRC} directory.
 
-        git clone https://code.google.com/p/mclinker/ ${MCLINKER_SRC}
+        git clone https://github.com/mclinker/mclinker.git ${MCLINKER_SRC}
 
 2. Find the specific LLVM revision or branch in README. For example, you may download LLVM trunk if you are working on master.
         
