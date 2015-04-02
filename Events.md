@@ -1,3 +1,28 @@
+## BSDCan 2013
+#### Using MCLinker as the system linker
+[BSDCan 2013](http://www.bsdcan.org/2013/), May 17, Ottawa, Canada
+
+> Abstract
+
+FreeBSD has moved the toolchain forward since the 2010 BSDCan Toolchain Summit. As the clang and llvm compiler infrastructure is imported into FreeBSD, a BSD-like licensed linker is essentially needed to complete the BSD toolchain infrastructure. This talk will introduce MCLinker, the first practical BSD licensed linker, with its current status and future possibilities in BSD.
+
+MCLinker is a toolchain infrastructure designed for optimizing programs in all stages of linking. Currently, the particular focus of MCLinker is on on-device linking. Compared to the traditional linkers (e.g., GNU ld), MCLinker performs much faster linking with lower memory usage. MCLinker has been one of the standard linkers in Android since the Jelly Bean release. We are currently working on the linking of FreeBSD based system.
+
+> Presenter
+
+Chinyen Chou, MediaTek Inc.
+
+## 2013 European LLVM Conference
+#### MCLinker: Design and Implementation of a Fragments-based Target-independent Linker
+[2013 European LLVM Conference](http://llvm.org/devmtg/2013-04/), April 29-30, 2013, Paris, France
+
+> Media
+
+Video and slides are available on the [conference site](http://llvm.org/devmtg/2013-04/).
+
+> Presenter
+
+Diana Chen, MediaTek Inc.
 ## CGO 2013 
 
 #### Tutorial on MCLinker and LLVM
@@ -27,32 +52,6 @@ A summary of topics to be covered:
 > Slides
 
 Click [here](http://code.google.com/p/mclinker/downloads/detail?name=Tutorial-on-MCLinker-and-LLVM-cgo2013.tar&can=2&q=#makechanges) to download the slides
-
-## BSDCan 2013
-#### Using MCLinker as the system linker
-[BSDCan 2013](http://www.bsdcan.org/2013/), May 17, Ottawa, Canada
-
-> Abstract
-
-FreeBSD has moved the toolchain forward since the 2010 BSDCan Toolchain Summit. As the clang and llvm compiler infrastructure is imported into FreeBSD, a BSD-like licensed linker is essentially needed to complete the BSD toolchain infrastructure. This talk will introduce MCLinker, the first practical BSD licensed linker, with its current status and future possibilities in BSD.
-
-MCLinker is a toolchain infrastructure designed for optimizing programs in all stages of linking. Currently, the particular focus of MCLinker is on on-device linking. Compared to the traditional linkers (e.g., GNU ld), MCLinker performs much faster linking with lower memory usage. MCLinker has been one of the standard linkers in Android since the Jelly Bean release. We are currently working on the linking of FreeBSD based system.
-
-> Presenter
-
-Chinyen Chou, MediaTek Inc.
-
-## 2013 European LLVM Conference
-#### MCLinker: Design and Implementation of a Fragments-based Target-independent Linker
-[2013 European LLVM Conference](http://llvm.org/devmtg/2013-04/), April 29-30, 2013, Paris, France
-
-> Media
-
-Video and slides are available on the [conference site](http://llvm.org/devmtg/2013-04/).
-
-> Presenter
-
-Diana Chen, MediaTek Inc.
 
 ## 2012 COSCUP
 #### MCLinker -- an LLVM Linker for Mobile Computing
