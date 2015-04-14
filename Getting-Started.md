@@ -1,4 +1,4 @@
-## Build MCLinker
+### Build MCLinker
 
 Follow the steps below to build MCLinker project.
 
@@ -43,20 +43,20 @@ Follow the steps below to build MCLinker project.
 
 >Besides, MCLinker provides some candies for developing in envsetup.sh. You can simply use command mk to build MCLinker everywhere. To do so, _source ${MCLINKER_SRC}/scripts/envsetup.sh_
 
-## Run
+### Run
 MCLinker builds shared objects, executables or partial links objects according to the given options. MCLinker supports several backends. Use -march or -m to specify the target device type.
 
-### synopsis
+#### synopsis
 ld.mcld [**options**] _objfile_
 
-### usage
+#### usage
 Build shared object from object files.
 
         ld.mcld -shared -march=arm ${filename}.o -sysroot=${ANDROID_SYSROOT} -o ${outputfile}.so
 
 For more supported options, please refer to _ld.mcld --help_
 
-## Run Unit Test
+### Run Unit Test
 MCLinker contains a set of unit tests inside the MCLinker repository. Unit tests help to test the specific class and its functions in MCLinker without running the whole program.
 
 To build and run unit tests:
@@ -66,17 +66,17 @@ To build and run unit tests:
 
 [Writing Unit Test](https://github.com/mclinker/mclinker/wiki/Writing-Unit-Test) gives the tutorial of creating and writing a unit test for MCLinker.
 
-## Run Regression Tests
+### Run Regression Tests
 MCLinker also contains a set of regression tests inside the repository, under ${MCLINKER_SRC}/test. The regression tests help to verify the specific features of MCLinker. To run the regression tests, simply go into the build directory and run the command _make check_.
 
         cd ${MCLINKER_BUILD}
         make check
 
-## Run Coding Style Checker
+### Run Coding Style Checker
 MCLinker follows Google's C++ style, and for the include style, it follows LLVM include style. In MCLinker, cpplint is involved to check the coding style. To run the checker, go into the build directory and run the command _make cpplint_.
 
         cd ${MCLINKER_BUILD}
         make cpplint
 
-## Bug Reports
+### Bug Reports
 Please report bugs and problems to [Issues](https://github.com/mclinker/mclinker/issues). Any suggestion for improvement is also welcome.
