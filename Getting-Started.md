@@ -10,14 +10,13 @@ Follow the steps below to build MCLinker project.
 2. Find the specific LLVM revision or branch in README. For example, you may download LLVM trunk if you are working on master.
         
         svn co http://llvm.org/svn/llvm-project/llvm/trunk llvm
-        cd llvm
 
 3. Build LLVM and install to directory ${LLVM_INSTALL}
         
-        cd ../           #go back to where you started
+        cd where you want to build llvm
         mkdir llvm-build
         cd llvm-build
-        ../llvm/configure --prefix=${LLVM_INSTALL}
+        cmake -DCMAKE_INSTALL_PREFIX=${LLVM_INSTALL} -DLLVM_ENABLE_PEDANTIC=off ${PATH_TO_LLVM_SOURCES}
         make all install
 
 >Since there is a bug in LLVM cmake script, we suggest you using auto-tools rather than cmake. see http://llvm.org/bugs/show_bug.cgi?id=14200
